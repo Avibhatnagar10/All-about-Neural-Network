@@ -1,0 +1,30 @@
+{
+  "name": "neurolab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4",
+    "@types/d3": "^7",
+    "@types/katex": "^0.16",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "d3": "^7",
+    "framer-motion": "^12",
+    "katex": "^0.16",
+    "lucide-react": "^0.577",
+    "prettier": "^3",
+    "react": "^19",
+    "react-dom": "^19",
+    "react-is": "^19.3.1",
+    "recharts": "^3",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "vite": "^7",
+    "zustand": "^5"
+  }
+}
